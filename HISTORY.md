@@ -2,8 +2,9 @@ Changelog
 =========
 
 
-(unreleased)
-------------
+0.6.8 (2026-11-12)
+------------------
+- Release: version 0.6.8 🚀 [Andreas Wicenec]
 - FMT and LINT issues fixed. [Andreas Wicenec]
 - Added num_of_inputs field to Gather construct. [Andreas Wicenec]
 - Added ID to construct nodes. Added full set of InputApp arguments.
