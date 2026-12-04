@@ -345,7 +345,7 @@ class DetailedDescription:
     def _gen_code_block(self):
         """Update indentation for pre-formatting the description."""
         if self.description:
-            self.description = self.description.replace("\n", "\n    ")
+            self.description = f"```{self.description}```"
 
     def process_descr(self):
         """Provide plugin style parsers for various formats."""
@@ -447,10 +447,11 @@ class GreatGrandChild:
                         p_value["type"],
                         self.member["params"],
                     )
+                desc = f"```\n{desc}\n```"
                 if self.is_classmethod:
-                    desc = f"_@classmethod_: {desc}"
+                    desc = f"_@classmethod_:\n{desc}"
                 elif self.is_member:
-                    desc = f"_::memberfunction_: {desc}"
+                    desc = f"_::memberfunction_:\n{desc}"
                 logger.debug("adding description param")
                 self.member["params"]["description"] = desc
 
